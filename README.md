@@ -32,5 +32,5 @@ I'm Tarek, a fourth-year Software and Systems Engineering student at Université
 </picture>
 </a>
 
-<a href="https://x.com/thetarekhatib"><img src="assets/link-x.svg" height="40" alt="Follow on X"></a> <a href="https://www.linkedin.com/in/tarekhatib/"><img src="assets/link-linkedin.svg" height="40" alt="LinkedIn"></a> <a href="https://tarekhatib.com"><img src="assets/link-site.svg" height="40" alt="tarekhatib.com"></a> <a href="mailto:tarekalkhatibb@gmail.com"><img src="assets/link-email.svg" height="40" alt="Email me"></a>
+<a href="https://x.com/thetarekhatib"><img src="assets/link-x.svg" height="40" alt="Follow on X"></a> <a href="https://www.linkedin.com/in/tarekhatib/"><img src="assets/link-linkedin.svg" height="40" alt="LinkedIn"></a> <a href="https://tarekhatib.com/portfolio"><img src="assets/link-site.svg" height="40" alt="Portfolio"></a> <a href="mailto:tarekalkhatibb@gmail.com"><img src="assets/link-email.svg" height="40" alt="Email me"></a>
 
